@@ -1,0 +1,79 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#1c1f2b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    max-width:700px;
+    width:100%;
+    background:#160128;
+    padding:20px;
+    border-radius:12px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:15px;
+}
+
+.profile-img{
+    width:150px;
+    height:150px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.content{
+    color:#d1d1d1;
+    text-align:center;
+}
+
+section{
+    margin-bottom:20px;
+}
+
+h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.skill-box{
+    background:#007bff;
+    color:white;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+.contact p,
+.about p{
+    line-height:1.6;
+}
+
+@media(max-width:768px){
+
+    .container{
+        padding:20px;
+    }
+
+    .profile-img{
+        width:120px;
+        height:120px;
+    }
+}
